@@ -1,11 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 28.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 150 150" style="enable-background:new 0 0 150 150;" xml:space="preserve">
-<g id="Layer_1">
-</g>
-<g id="Layer_2">
-	<path d="M139.5,142.1h-39.3v-14.8h-0.5c-8.5,17.8-25.5,19.3-36,19.3c-8.5,0-28.5-2-40.8-17.5c-11-13.8-12.5-23.8-12.5-42.8v-83H52
-		v76.8c0,9.5,0,27.8,22.3,27.8c12,0,23.8-6.3,23.8-28.3V3.4h41.5V142.1z"/>
-</g>
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M52.1538 8L20 12.871V21.5385L52.1538 16.6675V8Z" fill="#F15832"/>
+<path d="M52.1538 58.1547V49.6041L28.978 53.0956V40.9109L50.3443 37.6332V29.1539L20 33.7142V63L52.1538 58.1547Z" fill="#28303D"/>
 </svg>
